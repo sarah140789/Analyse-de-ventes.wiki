@@ -31,4 +31,7 @@ Generating visually compelling graphs tailored to different data types. 📊👀
 Interpreting insights derived from comprehensive dashboards. 🧠💡
 Synthesizing complex findings into actionable recommendations for stakeholders. 💼🔍
 Get ready to dive deep into the world of sales analysis and showcase your analytical prowess! 🌟💼 Let's make data-driven decisions that propel "The Grand Market" to new heights of success! 🚀📈
+
+
+
 ![Analyse de ventes avec Exel](https://github.com/sarah140789/Analyse-de-ventes/assets/81362799/90383504-4068-4eb5-8d68-172470c3bcbf)
